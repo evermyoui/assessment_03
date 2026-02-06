@@ -4,10 +4,11 @@ class Cone {
     private $height;
     private $radius;
 
-    public function __construct($height, $radius) {
+    public function __construct($diameter, $height) {
         $this->pi = 3.1416;
         $this->height = $height;
-        $this->radius = $radius;
+        // divide diamater to get radius
+        $this->radius = $diameter / 2;
     }
 
     public function getVolume() {
